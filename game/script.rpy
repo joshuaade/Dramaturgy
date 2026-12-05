@@ -288,9 +288,9 @@ label play_cards: # Sets out cards
                 jump a2 
     elif fate == "b":
         menu:
-            "Attempt to lift the stone":
+            "Stand and fight!":
                 jump b1
-            "Wait for help":
+            "Run!":
                 jump b2
     return
 

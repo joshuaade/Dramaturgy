@@ -16,11 +16,11 @@ jobs:
                 - package: win
                   channel: win
 
-                - package: mac
-                  channel: osx
+                #- package: mac
+                #  channel: osx
 
-                - package: linux
-                  channel: linux
+                #- package: linux
+                #  channel: linux
 
     runs-on: ubuntu-latest
     steps:
