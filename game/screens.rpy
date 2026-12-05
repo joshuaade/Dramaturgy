@@ -292,14 +292,16 @@ screen navigation():
     vbox:
         style_prefix "navigation"
 
-        xpos gui.navigation_xpos
-        yalign 0.5
+        #xalign 0.5
+        #yalign 0.8
+        #yoffset 300
 
         spacing gui.navigation_spacing
 
         if main_menu:
 
-            textbutton _("Start") action Start()
+            #textbutton _("Start") action Start()
+            imagebutton auto "gui/button/start_%s.png" xpos 10 ypos 10 focus_mask True action Start()
 
         else:
 
@@ -387,7 +389,7 @@ style main_menu_frame:
     xsize 420
     yfill True
 
-    background "gui/overlay/main_menu.png"
+    #background "gui/overlay/main_menu.png"
 
 style main_menu_vbox:
     xalign 1.0

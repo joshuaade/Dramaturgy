@@ -46,7 +46,7 @@ def generate_list():
     while len(card_list) < 7: # Somehow tie this to renpy thing, possibly put it in card class?
         new_card = Card(name = "test", slot = slot_num, card_type = random.choice(card_types), energy = random.randint(0,3), audience = 0, plot_point = "")
         if new_card.type == "buff":
-            new_card.audience = random.randint(-17,-7)
+            new_card.audience = random.randint(-10,10)
         elif new_card.type == "plot":
             new_card.plot = random.choice(plot_points)
         card_list.append(new_card)
